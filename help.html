@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Help | Purrsona Generator</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div id="app"></div>
+ <template id="page-template">
+  <section class="neo-card">
+    <h2 class="neo-section">How to Use Purrsona Generator</h2>
+
+    <p><strong>Before you start:</strong> If you downloaded this and want to run locally, you’ll need to open it through a local server (not just double-click the HTML file). This is because the generator uses JavaScript modules, which browsers block over <code>file://</code>. The easiest way is in your terminal:</p>
+
+    <pre><code>python3 -m http.server 8000</code></pre>
+
+    <p>Then open <code>http://localhost:8000</code> in your browser. This tells Python to serve the files like a tiny website so the code runs correctly. You can also use Node.js, VS Code’s Live Server, or any static file server.</p>
+
+    <p><strong>1. Choose a Theme</strong> <br> 
+    Options include <em>Food</em>, <em>Cheese</em>, <em>Cottagecore</em>, <em>Human Names</em>, <em>Chaos</em>, <em>Space</em>, <em>Ocean</em>, <em>Flora</em>, <em>Animals</em>, or <em>Mixed Bag</em>. Each theme has its own pool of nouns. “Mixed Bag” pulls from several categories for maximum variety.</p>
+
+    <p><strong>2. Choose Number of Names</strong> <br> 
+    Generate anywhere from 1 to 10 names at a time. The default is 10. More names means more chances to find the perfect one, but also makes it harder to choose just one!</p>
+
+    <p><strong>3. (Optional) Custom Word</strong> <br> 
+    Enter any word or phrase you want to appear in each generated name. It can go before or after the base. Great for nicknames, inside jokes, or themes.
+      <br><em>Example:</em> Adding “Oreo” → Biscotti Oreo, Oreo Muffin.</p>
+
+    <p><strong>4. (Optional) Seed</strong>  <br>
+    Enter a whole number to make your results repeatable. Same seed + same settings = the same list every time. Perfect for sharing exact results with friends.</p>
+
+    <p><strong>5. (Optional) Style Toggles</strong></p>
+      <ul>
+        <li><em>Alliteration</em> — adds an adjective that matches the noun’s first letter(s) (e.g., <em>Tiny Tulip</em>).</li>
+        <li><em>Trochaic bias</em> — prefers multi-syllable nouns ending in stop consonants (e.g., <em>Muffin</em>, <em>Biscotti</em>).</li>
+        <li><em>Diminutives</em> — appends affectionate endings like <em>-kins</em>, <em>-ito</em>, <em>-ette</em>, <em>-tron</em>, etc.</li>
+        <li><em>Fancy title</em> — prepends honorifics like <em>Sir</em>, <em>Duchess</em>, <em>Captain</em>, <em>Professor</em>.</li>
+        <li><em>Reduplication</em> — doubles short words or repeats syllables of longer ones (e.g., <em>Noodles Noodles</em>, <em>Muffin-fin</em>).</li>
+      </ul>
+
+    <p><strong>6. Click Generate</strong> <br> 
+    Click the button to see your results. Each name has a “Copy” button for quick reuse.</p>
+
+    <p><strong>7. Have Fun!</strong>  <br>
+    Try different themes, seeds, and style toggles to explore the space of possible names.</p>
+
+    <p><strong>Running Into Issues?</strong> Try troubleshooting.</p>
+  </section>
+</template>
+  <script src="./js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Purrsona Generator</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <!-- Frame will load here -->
+  <div id="app"></div>
+
+  <!-- Page content template -->
+  <template id="page-template">
+    <section class="neo-card controls">
+      <h2 class="neo-section">Give Your Cat a Name</h2>
+
+      <div class="row four">
+        <!-- Theme selector -->
+        <div>
+          <label for="theme">Theme</label>
+          <select id="theme">
+            <option value="mixed" selected>Mixed Bag</option>
+            <option value="food">Food</option>
+            <option value="cheese">Cheese</option>
+            <option value="cottagecore">Cottagecore</option>
+            <option value="human">Human Names</option>
+            <option value="chaos">Chaos</option>
+            <option value="space">Space</option>
+            <option value="ocean">Ocean</option>
+            <option value="flora">Flora</option>
+            <option value="animals">Animals</option>
+          </select>
+        </div>
+
+        <!-- Number of names -->
+        <div>
+          <label for="count">How many names?</label>
+          <select id="count">
+            <option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option>
+            <option>7</option><option>8</option><option>9</option>
+            <option selected>10</option>
+          </select>
+        </div>
+
+        <!-- Custom word insertion -->
+        <div>
+          <label for="neoseed">Custom Word (optional)</label>
+          <input id="neoseed" type="text" placeholder="oreo" />
+        </div>
+
+        <!-- Seed number -->
+        <div>
+          <label for="seed">Seed Number (optional)</label>
+          <input id="seed" type="number" placeholder="42" />
+        </div>
+      </div>
+
+      <!-- Style toggles -->
+      <div class="checkboxes">
+        <label class="check"><input id="optAllit" type="checkbox" /> Alliteration</label>
+        <label class="check"><input id="optTrochee" type="checkbox" /> Trochaic Bias (rhythm)</label>
+        <label class="check"><input id="optDiminutive" type="checkbox" /> Diminutives</label>
+        <label class="check"><input id="optTitle" type="checkbox" /> Fancy Title (Sir, Duchess…)</label>
+        <label class="check"><input id="optRedup" type="checkbox" /> Reduplication</label>
+      </div>
+
+      <!-- Generate + status -->
+      <div class="actions">
+        <button id="generate" class="neo-btn" type="button">Generate</button>
+        <span class="badge" id="status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="neo-card">
+      <h2 class="neo-section">Results</h2>
+      <div class="results" id="results"></div>
+    </section>
+  </template>
+
+  <!-- Load shared frame logic -->
+  <script src="./js/site.js"></script>
+  <!-- Load generator logic -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

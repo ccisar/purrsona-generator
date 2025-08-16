@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | Purrsona Generator</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div id="app"></div>
+    <template id="page-template">
+    <!-- THE PROJECT -->
+    <section class="neo-card">
+      <h2 class="neo-section">About The Project</h2>
+      <p><strong>Thank you for checking out Purrsona Generator!</strong> I’ve been told that I give my cats excellent names and wanted to share the joy of delightful nomenclature. Combining the power of linguistics and old-school HTML, here lives that union. <i>Commence the auto-naming of cats!</i></p>
+
+      <p><strong>Stack:</strong> 100% static HTML/CSS/JS (no build tools), split into ES modules:</p>
+      <ul>
+        <li><code>js/generator.js</code>: core name generator logic.</li>
+        <li><code>js/app.js</code>: controller—reads controls → calls generator → renders results with copy buttons.</li>
+        <li><code>frame.html</code> + <code>js/site.js</code>: shared sidebar/header/footer “frame”; rotates footer catchphrases and sets favicon.</li>
+        <li><code>css/styles.css</code>: retro-style UI skin.</li>
+      </ul>
+
+      <hr>
+
+      <p>The generator uses weighted word lists and a seeded pseudo-random number generator (PRNG) so that results are reproducible: the same inputs yield the same outputs. Linguistic details below.</p>
+
+      <p><strong>Custom Word (optional):</strong> You can add your own word/phrase, which gets woven into the result (sometimes at the start, sometimes at the end).
+        <br><em>Example:</em> Adding “Oreo” → Captain Biscotti Oreo.</p>
+
+      <p><strong>Theme Pools:</strong> Food, Cheese, Cottagecore, Human, Chaos, Space, Ocean, Flora, Animals, and Mixed. Themes bias the sampler toward on-topic nouns.
+        <br><em>Examples:</em> Food → Muffin, Biscotti, Mochi. Space → Nebula, Photon, Luna.</p>
+
+      <p><strong>Trochaic Bias:</strong> Optionally prefers multi-syllable nouns ending in a stop consonant; approximated using syllable heuristics and weighted scoring.
+        <br><em>Example:</em> MUF-fin, BIS-cot-ti.</p>
+
+      <p><strong>Reduplication:</strong> Repeats short words fully, or partially repeats syllables of longer words for extra cuteness cuteness.
+        <br><em>Examples:</em> Noodles Noodles, Muffin-fin.</p>
+
+      <p><strong>Diminutives:</strong> Appends affectionate suffixes (<em>-kins</em>, <em>-ito/-ita</em>, <em>-ette</em>, <em>-ling</em>, <em>-tron</em>, etc.). If the suffix begins with a vowel, the base word trims its final vowel for smoother flow.
+        <br><em>Example:</em> Muffin → Muffinito.</p>
+
+      <p><strong>Alliteration:</strong> Adds an adjective that matches the noun’s onset (first 1–2 letters). If no good match is found, it falls back to playful defaults.
+        <br><em>Examples:</em> Tiny Tulip, Gnarly Grenade.</p>
+
+      <p><strong>Titles:</strong> Optional honorifics or vocatives (<em>Sir</em>, <em>Duchess</em>, <em>Captain</em>, <em>Professor</em>) prepend to the generated phrase.
+        <br><em>Examples:</em> Sir Patrick Stewart, Captain Noodles.</p>
+
+      <hr>
+
+      <p><img src="css/heart.png" height="16" width="16" alt="" /> <strong>AI STATEMENT:</strong> ChatGPT-5 helped scaffold the initial code and generator functions, polish the UI glue, and build the reusable frame system. I’ll keep iterating with Chat as needed.</p>
+
+      <p><strong>What’s upcoming?</strong> Extra themes nodding to classic web aesthetics. More pixel art. More linguistics.</p>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section class="neo-card">
+      <h2 class="neo-section">About Me</h2>
+      <p>Hi, I'm ccisar! I'm a computational linguist blending theory and machine learning to build safe, human-centered AI systems. My work often lives at the intersection of meaning representation, gender and identity, and the evolving nature of LLMs. This project was built so I could have a bit of practice and to be a fun tribute to my four furry agents of chaos: Thunder Muffin, Captain Noodles, Duke Biscotti, and Sir Patrick Stewart. Enjoy!</p>
+
+      <p>
+        🌐 <a href="https://www.caitlincisar.com/" target="_blank" rel="noopener">Website</a> |
+        💻 <a href="https://github.com/ccisar" target="_blank" rel="noopener">GitHub</a> |
+        🔗 <a href="https://www.linkedin.com/in/caitlin-cisar-634465159/" target="_blank" rel="noopener">LinkedIn</a><br>
+      <img src="./css/ccisar_cats.png" alt="The Cats" style="max-width:15%;border:0px solid #ccc;padding:4px;background:#fff;"></p>
+    </section>
+  </template>
+
+  <script src="./js/site.js"></script>
+</body>
+</html>
